@@ -1,3 +1,81 @@
 npx create react app
 
 nmp creat vite@latest
+
+3 types ke function hote hai 
+
+1 
+const app1 = function (){
+    return (
+    <h1> hello </h1>
+    )
+}
+2
+const app2 = () => {
+    return (
+        <h1> hello </h1>
+    )
+}
+3
+function app3 (){
+    return (
+        <h1> hello </h1>
+    )
+}
+
+
+Elemets Declaration 
+By default App.jsx only one elemet leta hai so we 3 method to declare more than one elememts 
+
+1. Give a parent elemet
+
+for example <div> or <section>
+code :- <div>
+        <p>
+            <h1> hello </h1>
+        </p>
+        </div>
+Here div is a parent elemet
+
+2
+fragement
+note :- for farment we have to first import fragement module
+code:- import {fragment} from "react"
+
+exampl:- 
+    <Fragemt>
+        <h1>hello </h1>
+    </Fragemt>
+
+3 Empty tag or fragemnt update version
+example :- 
+    <>
+    <h1> hello </h1>
+    </>
+######## How to use javascript in html in react 
+Note:- we can not use if and else and decalre varaibele in return we have to decalre ouside of function
+example :-
+var a = 4;
+
+function app(){
+    return(
+        <>
+        <h1> value of a is {a}</h1>
+        </>
+    )
+}
+Important points 
+1.File name and function name alwasys start with capital letter 
+2.short cut key to import direclty isimport Footer from "../layout/Footer"
+ ctrl + space and then enter 
+3.Do all the work in src folder 
+        layout                 pages
+          ||                    ||
+        Here that file  |    Unique file code come 
+        code came which |
+        is common in    |
+        all file        |
+    Example:- Header,   |   Example:- Home,Pages
+              Footer    |
+
+4.Close all the tag in react index speacilly the one code which we copy frpm bootstrap.
